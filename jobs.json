@@ -9,7 +9,7 @@
     "stages": "",
     "link": "https://shell.wd3.myworkdayjobs.com/shellcareers?source=APPLICANT_SOURCE_Global_Page&jobFamilyGroup=a87fe1bd64b801c27afe843fa72c4e0c",
     "company": "Shell",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Shell::shell assessed internship programme": {
     "title": "Shell Assessed Internship Programme",
@@ -21,7 +21,7 @@
     "stages": "",
     "link": "https://www.shell.com/careers/about-careers-at-shell/assessed-internships.html",
     "company": "Shell",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "AtkinsRealis::graduate landscape architect": {
     "title": "Graduate landscape Architect",
@@ -325,7 +325,7 @@
   },
   "Engineering Safety::graduate safety engineering consultants": {
     "title": "Graduate Safety Engineering Consultants",
-    "location": "Farnham (Surrey), Guildford (Surrey)",
+    "location": "Farnham, Surrey, Guildford, Surrey",
     "discipline": "Chemical, Process",
     "kind": "graduate",
     "opens": null,
@@ -333,7 +333,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/966/engineering-safety/graduate-job/39381/graduate-safety-engineering-consultants",
     "company": "Engineering Safety",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "ExxonMobil::engineering graduate": {
     "title": "Engineering Graduate",
@@ -369,7 +369,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/508/veolia-uk/graduate-job/87173/chemist",
     "company": "Veolia UK",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Tetra Tech::extraction chemist": {
     "title": "Extraction Chemist",
@@ -457,15 +457,15 @@
   },
   "Stantec::graduate energy engineer - 2027": {
     "title": "Graduate Energy Engineer - 2027",
-    "location": "Castlebar, Cork, Dublin and Galway",
+    "location": "Castlebar, Cork, Dublin, Galway",
     "discipline": "Energy",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/44/stantec/graduate-job/82239/graduate-energy-engineer-2027",
     "company": "Stantec",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Stantec::graduate geotechnical or geoenvironmental engineer - 2027": {
     "title": "Graduate Geotechnical or Geoenvironmental Engineer - 2027",
@@ -645,7 +645,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/807/blackrock/work-placement-internship/81595/2027-client-and-product-summer-internship-programme-emea",
     "company": "BlackRock",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "BlackRock::2027 placement programme - technology - software engineering": {
     "title": "2027 Placement Programme - Technology - Software Engineering",
@@ -986,14 +986,14 @@
   "Halo::graduate scheme 2027": {
     "title": "Graduate Scheme 2027",
     "location": "Ipswich",
-    "discipline": "Business",
+    "discipline": "Software",
     "kind": "graduate",
     "opens": null,
     "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1181/halo/graduate-job/81773/graduate-scheme-2027",
     "company": "Halo",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "BlackRock::2027 summer internship programme - investments - global capital markets": {
     "title": "2027 Summer Internship Programme - Investments - Global Capital Markets",
@@ -1069,15 +1069,15 @@
   },
   "Midsummer Energy Ltd::sales associate/sales executive, sustainable heating division": {
     "title": "Sales Associate/Sales Executive, Sustainable Heating Division",
-    "location": "Cambridge and Glasgow",
-    "discipline": "Business",
+    "location": "Cambridge, Glasgow",
+    "discipline": "Energy",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1012/midsummer-energy-ltd/graduate-job/81325/sales-associate-sales-executive-sustainable-heating-division",
     "company": "Midsummer Energy Ltd",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Switch2 Energy::junior heat network engineer": {
     "title": "Junior Heat Network Engineer",
@@ -1237,7 +1237,7 @@
   },
   "The British Army::army reserve officer": {
     "title": "Army Reserve Officer",
-    "location": "Sandhurst (Berkshire)",
+    "location": "Sandhurst",
     "discipline": "Business",
     "kind": "graduate",
     "opens": null,
@@ -1245,7 +1245,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/516/the-british-army/graduate-job/45156/army-reserve-officer",
     "company": "The British Army",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "The British Army::engineering officer": {
     "title": "Engineering Officer",
@@ -1477,15 +1477,15 @@
   },
   "KEYENCE::business development graduate - 2027": {
     "title": "Business Development Graduate - 2027",
-    "location": "Uxbridge (London), Birmingham, Manchester and Newcastle, Dublin",
+    "location": "Uxbridge, Birmingham, Manchester, Newcastle",
     "discipline": "Business",
     "kind": "graduate",
     "opens": "2027-06-01",
-    "deadline": "2026-10-31",
+    "deadline": "2026-12-31",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/923/keyence/graduate-job/82240/business-development-graduate-2027",
     "company": "KEYENCE",
-    "seen": "2026-09-28"
+    "seen": "2026-12-15"
   },
   "ExxonMobil::global trading commercial graduate": {
     "title": "Global Trading Commercial Graduate",
@@ -1537,15 +1537,15 @@
   },
   "Royal Navy::weapon engineer officer": {
     "title": "Weapon Engineer Officer",
-    "location": "Dartmouth then UK & International Travel",
+    "location": "Dartmouth, UK, International",
     "discipline": "Mechanical",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/138/royal-navy/graduate-job/6628/weapon-engineer-officer",
     "company": "Royal Navy",
-    "seen": "2026-09-28"
+    "seen": "2026-12-15"
   },
   "BlackRock::2027 full-time analyst programme - operations - investment operations": {
     "title": "2027 Full-Time Analyst Programme - Operations - Investment Operations",
@@ -1593,7 +1593,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/807/blackrock/graduate-job/81621/2027-full-time-analyst-programme-operations-client-experience-operations",
     "company": "BlackRock",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "BlackRock::2027 full-time analyst programme - investments - investment research": {
     "title": "2027 Full-Time Analyst Programme - Investments - Investment Research",
@@ -1797,7 +1797,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/807/blackrock/graduate-job/81618/2027-full-time-analyst-programme-investments-portfolio-management",
     "company": "BlackRock",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "WTW::graduate programmes - 2027": {
     "title": "Graduate Programmes - 2027",
@@ -1825,7 +1825,7 @@
   },
   "The British Army::artillery officer": {
     "title": "Artillery Officer",
-    "location": "Sandhurst then UK & International Travel",
+    "location": "Sandhurst, UK, International",
     "discipline": "Business",
     "kind": "graduate",
     "opens": null,
@@ -1833,7 +1833,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/516/the-british-army/graduate-job/70992/artillery-officer",
     "company": "The British Army",
-    "seen": "2026-09-21"
+    "seen": "2026-12-15"
   },
   "Get Into Teaching::initial teaching training (itt)": {
     "title": "Initial Teaching Training (ITT)",
@@ -2617,15 +2617,15 @@
   },
   "Bank of America::global technology software engineer summer 2027 analyst": {
     "title": "Global Technology Software Engineer Summer 2027 Analyst",
-    "location": "Bromley",
-    "discipline": "",
+    "location": "Chester",
+    "discipline": "Software",
     "kind": "summer",
-    "opens": null,
-    "deadline": "2026-10-11",
+    "opens": "2027-06-01",
+    "deadline": "2026-12-17",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/236/bank-of-america/work-placement-internship/82344/global-technology-software-engineer-summer-2027-analyst",
+    "link": "https://www.gradcracker.com/hub/236/bank-of-america/work-placement-internship/88870/global-technology-software-engineer-summer-2027-analyst",
     "company": "Bank of America",
-    "seen": "2026-09-07"
+    "seen": "2026-12-15"
   },
   "Jane Street::software engineer internship (june - september)": {
     "title": "Software Engineer Internship (June - September)",
@@ -2701,7 +2701,7 @@
   },
   "Arcadis::graduate electrical energy engineer": {
     "title": "Graduate Electrical Energy Engineer",
-    "location": "Edinburgh and Glasgow",
+    "location": "Edinburgh, Glasgow",
     "discipline": "Electrical",
     "kind": "graduate",
     "opens": null,
@@ -2709,7 +2709,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/409/arcadis/graduate-job/82569/graduate-electrical-energy-engineer",
     "company": "Arcadis",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "HDR::graduate engineer - power": {
     "title": "Graduate Engineer - Power",
@@ -2797,7 +2797,7 @@
   },
   "The British Army::army reserve soldier": {
     "title": "Army Reserve Soldier",
-    "location": "Sandhurst & UK & International travel",
+    "location": "Sandhurst, UK, International",
     "discipline": "Business",
     "kind": "graduate",
     "opens": null,
@@ -2805,7 +2805,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/516/the-british-army/graduate-job/45186/army-reserve-soldier",
     "company": "The British Army",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Reddie & Grose::2027 graduate trainee trade mark attorney": {
     "title": "2027 Graduate Trainee Trade Mark Attorney",
@@ -2873,11 +2873,11 @@
     "discipline": "Business",
     "kind": "graduate",
     "opens": null,
-    "deadline": "2027-01-01",
+    "deadline": "2027-02-05",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/638/morrisons/graduate-job/87613/myton-manufacturing-operational-graduate-scheme",
     "company": "Morrisons",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "Herbert Smith Freehills Kramer::2027 london - summer vacation scheme (open to final year stem students)": {
     "title": "2027 London - Summer Vacation Scheme (Open to final year STEM students)",
@@ -3297,7 +3297,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/820/jane-street/work-placement-internship/82387/machine-learning-researcher-internship-june-september",
     "company": "Jane Street",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Airbus::materials and processes placement (12.5 months)": {
     "title": "Materials and Processes Placement (12.5 months)",
@@ -4005,7 +4005,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1115/oliver-wyman/work-placement-internship/83481/data-and-analytics-summer-internship-2027",
     "company": "Oliver Wyman",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Barclays::quantitative finance associate off cycle internship programme 2027": {
     "title": "Quantitative Finance Associate Off Cycle Internship Programme 2027",
@@ -4021,15 +4021,15 @@
   },
   "Barclays::2027 technology developer summer internship programme": {
     "title": "2027 Technology Developer Summer Internship Programme",
-    "location": "London",
+    "location": "Northampton, Knutsford (Cheshire)",
     "discipline": "Software",
     "kind": "summer",
     "opens": "2027-06-01",
-    "deadline": "2026-11-28",
+    "deadline": "rolling",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/180/barclays/work-placement-internship/87453/2027-technology-developer-summer-internship-programme",
+    "link": "https://www.gradcracker.com/hub/180/barclays/work-placement-internship/88561/2027-technology-developer-summer-internship-programme",
     "company": "Barclays",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "AWE::logistics & transport – year in industry": {
     "title": "Logistics & Transport – Year in Industry",
@@ -4069,15 +4069,15 @@
   },
   "ScottishPower::engineering graduate": {
     "title": "Engineering Graduate",
-    "location": "Central and Southern Scotland, Northwest England and Mid and North Wales",
+    "location": "Central and Southern Scotland, Northwest England, Mid and North Wales",
     "discipline": "Electrical",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "2027-01-03",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/334/scottishpower/graduate-job/83781/engineering-graduate",
     "company": "ScottishPower",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Tata Consultancy Services (TCS)::junior engineer": {
     "title": "Junior Engineer",
@@ -4117,15 +4117,15 @@
   },
   "Arup::graduate power systems engineer - hv networks": {
     "title": "Graduate Power Systems Engineer - HV Networks",
-    "location": "Manchester and Birmingham",
+    "location": "Manchester, Birmingham",
     "discipline": "Electrical",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/graduate-job/83624/graduate-power-systems-engineer-hv-networks",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "PwC::graduate technology and ai": {
     "title": "Graduate Technology and AI",
@@ -4153,7 +4153,7 @@
   },
   "Softwire::graduate consultant software engineer 2027": {
     "title": "Graduate Consultant Software Engineer 2027",
-    "location": "London, Cambridge and Manchester",
+    "location": "London, Cambridge, Manchester",
     "discipline": "Software",
     "kind": "graduate",
     "opens": null,
@@ -4161,7 +4161,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/830/softwire/graduate-job/83514/graduate-consultant-software-engineer-2027",
     "company": "Softwire",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Barclays::2027 technology developer graduate programme": {
     "title": "2027 Technology Developer Graduate Programme",
@@ -4577,11 +4577,11 @@
     "discipline": "Software",
     "kind": "placement",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/956/amazon/work-placement-internship/88393/operations-engineering-intern-12-months-start-date-q2-2027",
     "company": "Amazon",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "RWE::year in industry engineering management": {
     "title": "Year in Industry Engineering Management",
@@ -4696,12 +4696,12 @@
     "location": "London",
     "discipline": "Business",
     "kind": "internship",
-    "opens": "2027-01-01",
+    "opens": null,
     "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/956/amazon/work-placement-internship/84210/financial-analyst-intern-2027",
     "company": "Amazon",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "PurpleSector::data scientist - placement student (problem solving & industrial insight)": {
     "title": "Data Scientist - Placement Student (Problem Solving & Industrial Insight)",
@@ -4749,7 +4749,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1399/white-and-case/work-placement-internship/84180/middle-east-vacation-scheme-spring-2027",
     "company": "White & Case",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Organon::student placement - packaging engineering": {
     "title": "Student Placement - Packaging Engineering",
@@ -4853,11 +4853,11 @@
     "discipline": "Electrical",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "2027-01-28",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/106/atkinsrealis/graduate-job/83657/electrical-and-ec-and-i-engineering-graduate-scheme",
     "company": "AtkinsRéalis",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Mott MacDonald::2027 uk graduate mechanical building services engineering career path": {
     "title": "2027 UK Graduate Mechanical Building Services Engineering Career Path",
@@ -4877,11 +4877,11 @@
     "discipline": "Electrical",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/3/mott-macdonald/graduate-job/84077/2027-uk-graduate-electrical-building-services-engineering-career-path",
     "company": "Mott MacDonald",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Mott MacDonald::2027 uk graduate consultancy career path: net zero buildings": {
     "title": "2027 UK Graduate Consultancy Career Path: Net Zero Buildings",
@@ -4897,15 +4897,15 @@
   },
   "Deloitte::graduate - it audit": {
     "title": "Graduate - IT Audit",
-    "location": "Birmingham, Bristol, Leeds, Manchester",
+    "location": "Leeds",
     "discipline": "Software",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "rolling",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/85191/graduate-it-audit",
+    "link": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/85215/graduate-it-audit",
     "company": "Deloitte",
-    "seen": "2026-11-02"
+    "seen": "2026-12-15"
   },
   "BDO::2027 audit technology graduate programme": {
     "title": "2027 Audit Technology Graduate Programme",
@@ -4922,14 +4922,14 @@
   "EY::tax technology & transformation graduate programme - september 2027 intake": {
     "title": "Tax Technology & Transformation Graduate Programme - September 2027 intake",
     "location": "Belfast",
-    "discipline": "Software",
+    "discipline": "Business",
     "kind": "graduate",
     "opens": "2027-09-01",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/615/ey/graduate-job/84353/tax-technology-and-transformation-graduate-programme-september-2027-intake",
+    "link": "https://www.gradcracker.com/hub/615/ey/graduate-job/84571/tax-technology-and-transformation-graduate-programme-september-2027-intake",
     "company": "EY",
-    "seen": "2026-09-28"
+    "seen": "2026-12-15"
   },
   "EY::technology risk - data assurance graduate programme - september 2027 intake": {
     "title": "Technology Risk - Data Assurance Graduate Programme - September 2027 intake",
@@ -5258,14 +5258,14 @@
   "AtkinsRealis::transport planning graduate programme": {
     "title": "Transport Planning Graduate Programme",
     "location": "Various locations",
-    "discipline": "Transportation, Environment, Planning & Sustainability",
+    "discipline": "Transportation",
     "kind": "graduate",
     "opens": null,
     "deadline": null,
     "stages": "",
     "link": "https://careers.atkinsrealis.com/en/jobs/transport-planning-graduate-programme-gr-246",
     "company": "AtkinsRealis",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Jacobs::entry level water/wastewater engineering graduate": {
     "title": "Entry Level Water/Wastewater Engineering Graduate",
@@ -5373,7 +5373,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/449/galliford-try/graduate-job/84967/graduate-process-design-engineer-2027-environment",
     "company": "Galliford Try",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Kent::graduate subsea engineer": {
     "title": "Graduate Subsea Engineer",
@@ -5397,7 +5397,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/649/kaizen-institute/graduate-job/81293/graduate-operations-consultants",
     "company": "Kaizen Institute",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Galliford Try::graduate commissioning engineer 2027 - environment": {
     "title": "Graduate Commissioning Engineer 2027 - Environment",
@@ -5409,7 +5409,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/449/galliford-try/graduate-job/84953/graduate-commissioning-engineer-2027-environment",
     "company": "Galliford Try",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "AECOM::air quality graduate consultant": {
     "title": "Air Quality Graduate Consultant",
@@ -5486,14 +5486,14 @@
   "Edwards::ida yini chemist": {
     "title": "IDA YINI Chemist",
     "location": "Bristol",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Chemistry",
     "kind": "placement",
     "opens": null,
     "deadline": "2027-01-15",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/238/edwards/work-placement-internship/85151/ida-yini-chemist",
     "company": "Edwards",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Arup::industrial placement - civil engineering - water": {
     "title": "Industrial Placement - Civil Engineering - Water",
@@ -5572,24 +5572,24 @@
     "location": "Various locations",
     "discipline": "Chemical",
     "kind": "placement",
-    "opens": "2027-09-01",
+    "opens": null,
     "deadline": "2026-12-31",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/408/wsp/work-placement-internship/85094/2027-year-in-industry-placements-uk",
     "company": "WSP",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "WSP::2027 summer placements (uk)": {
     "title": "2027 Summer Placements (UK)",
     "location": "Various locations",
     "discipline": "Chemical",
     "kind": "summer",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2026-12-31",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/408/wsp/work-placement-internship/85093/2027-summer-placements-uk",
     "company": "WSP",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Rolls-Royce::engineering and technology graduate programme": {
     "title": "Engineering and Technology Graduate Programme",
@@ -5661,7 +5661,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1406/mishcon-de-reya-llp/work-placement-internship/84543/vacation-scheme-summer-2027",
     "company": "Mishcon de Reya LLP",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Mishcon de Reya LLP::vacation scheme: spring 2027": {
     "title": "Vacation Scheme: Spring 2027",
@@ -5678,14 +5678,14 @@
   "PwC::summer internship programme 2027": {
     "title": "Summer Internship Programme 2027",
     "location": "Multiple UK Locations",
-    "discipline": "",
+    "discipline": "Business",
     "kind": "summer",
     "opens": "2027-06-01",
     "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/478/pwc/work-placement-internship/84865/summer-internship-programme-2027",
     "company": "PwC",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Arup::graduate energy consultant": {
     "title": "Graduate Energy Consultant",
@@ -5749,27 +5749,27 @@
   },
   "Arup::graduate infrastructure electrical engineer (energy, water & resources)": {
     "title": "Graduate Infrastructure Electrical Engineer (Energy, Water & Resources)",
-    "location": "Cardiff and Birmingham",
+    "location": "Cardiff, Birmingham",
     "discipline": "Electrical",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/graduate-job/84621/graduate-infrastructure-electrical-engineer-energy-water-and-resources",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Arup::graduate infrastructure electrical engineer": {
     "title": "Graduate Infrastructure Electrical Engineer",
-    "location": "Newcastle, Manchester, Leeds, Whitehaven (Cumbria)",
+    "location": "Manchester, Leeds, Newcastle, Whitehaven",
     "discipline": "Electrical",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "2026-12-18",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/169/arup/graduate-job/86007/graduate-infrastructure-electrical-engineer",
+    "link": "https://www.gradcracker.com/hub/169/arup/graduate-job/86008/graduate-infrastructure-electrical-engineer",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "M Group::trainee planner": {
     "title": "Trainee Planner",
@@ -5788,12 +5788,12 @@
     "location": "Glasgow",
     "discipline": "Electrical",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/graduate-job/84606/graduate-electrical-engineer-power-systems-and-hv",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Lane Clark & Peacock (LCP)::energy research analysis summer internship": {
     "title": "Energy Research Analysis Summer Internship",
@@ -5848,12 +5848,12 @@
     "location": "Birmingham",
     "discipline": "Electrical",
     "kind": "placement",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/work-placement-internship/87725/industrial-placement-electrical-engineer-power-systems-analysis-and-hv-engineering",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Cummins::placement student - electronic system engineering": {
     "title": "Placement Student - Electronic System Engineering",
@@ -6153,7 +6153,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/483/eet-fuels/graduate-job/85486/graduate-hsse-health-safety-security-and-environment",
     "company": "EET Fuels",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "National Gas::compliance officer graduate": {
     "title": "Compliance Officer Graduate",
@@ -6165,7 +6165,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1241/national-gas/graduate-job/88334/compliance-officer-graduate",
     "company": "National Gas",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Johnson Matthey::electrical controls graduate engineer": {
     "title": "Electrical Controls Graduate Engineer",
@@ -6177,7 +6177,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/147/johnson-matthey/graduate-job/85577/electrical-controls-graduate-engineer",
     "company": "Johnson Matthey",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "BAE Systems::graduate nuclear safety regulation": {
     "title": "Graduate Nuclear Safety Regulation",
@@ -6249,7 +6249,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1189/ecolutia-services/graduate-job/85351/field-service-engineer-fse",
     "company": "Ecolutia Services",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Veolia UK::plant operator": {
     "title": "Plant Operator",
@@ -6541,15 +6541,15 @@
   },
   "AECOM::graduate civil engineer renewable energy - 2027 start": {
     "title": "Graduate Civil Engineer Renewable Energy - 2027 start",
-    "location": "Edinburgh, Glasgow and Inverness (Hybrid)",
+    "location": "Edinburgh, Glasgow, Inverness",
     "discipline": "Civil",
     "kind": "graduate",
-    "opens": null,
-    "deadline": null,
+    "opens": "2027-04-01",
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/60/aecom/graduate-job/85373/graduate-civil-engineer-renewable-energy-2027-start",
     "company": "AECOM",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "AECOM::graduate electrical engineer (renewable energy) - 2027 starts": {
     "title": "Graduate Electrical Engineer (Renewable Energy) - 2027 Starts",
@@ -6590,26 +6590,26 @@
   "Mott MacDonald::2027 uk summer placement programme": {
     "title": "2027 UK Summer Placement Programme",
     "location": "Various locations",
-    "discipline": "Civil, Energy",
+    "discipline": "Civil, Building Services, Transport, Environment, Energy, Water, Electrical",
     "kind": "summer",
     "opens": null,
     "deadline": "2027-01-15",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/3/mott-macdonald/work-placement-internship/85562/2027-uk-summer-placement-programme",
     "company": "Mott MacDonald",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Mott MacDonald::2027 uk industrial placement programme": {
     "title": "2027 UK Industrial Placement Programme",
     "location": "Various locations",
-    "discipline": "Civil, Energy",
+    "discipline": "Civil, Building Services, Transport, Environment, Energy, Water, Electrical",
     "kind": "placement",
     "opens": null,
     "deadline": "2027-01-15",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/3/mott-macdonald/work-placement-internship/85561/2027-uk-industrial-placement-programme",
     "company": "Mott MacDonald",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "AtkinsRealis::project controls, risk and planning summer placement": {
     "title": "Project Controls, Risk and Planning Summer Placement",
@@ -6789,7 +6789,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/787/wood/graduate-job/85901/graduate-flow-assurance-engineer",
     "company": "Wood",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "National Gas::safe systems of work engineering graduate": {
     "title": "Safe Systems of Work Engineering Graduate",
@@ -6885,7 +6885,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1138/william-grant-and-sons/graduate-job/86154/technical-graduate-programme",
     "company": "William Grant & Sons",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "PA Consulting Group::2027 graduate - applied scientist (materials science)": {
     "title": "2027 Graduate - Applied Scientist (Materials Science)",
@@ -6914,14 +6914,14 @@
   "Arup::summer intern - civil engineering - water": {
     "title": "Summer Intern - Civil Engineering - Water",
     "location": "Belfast",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Civil",
     "kind": "summer",
     "opens": null,
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/work-placement-internship/85975/summer-intern-civil-engineering-water",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "NATS::engineering & technology graduate scheme": {
     "title": "Engineering & Technology Graduate Scheme",
@@ -7012,24 +7012,24 @@
     "location": "Birmingham",
     "discipline": "Electrical",
     "kind": "summer",
-    "opens": null,
+    "opens": "2027-06-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/work-placement-internship/85982/summer-intern-electrical-engineer-power-systems-and-hv-networks",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Arup::summer intern - power systems & hv networks": {
     "title": "Summer Intern - Power Systems & HV Networks",
     "location": "Manchester",
     "discipline": "Electrical",
     "kind": "summer",
-    "opens": null,
+    "opens": "2027-06-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/work-placement-internship/85990/summer-intern-power-systems-and-hv-networks",
     "company": "Arup",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Phillips 66::electrical engineer industrial placement": {
     "title": "Electrical Engineer Industrial Placement",
@@ -7217,11 +7217,11 @@
     "discipline": "Chemical, Process",
     "kind": "summer",
     "opens": null,
-    "deadline": "rolling",
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/106/atkinsrealis/work-placement-internship/86610/chemical-and-process-engineering-summer-placement",
     "company": "AtkinsRéalis",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "AtkinsRéalis::chemical and process engineering industrial year placement": {
     "title": "Chemical and Process Engineering Industrial Year Placement",
@@ -7262,26 +7262,26 @@
   "PepsiCo::supply chain industrial placement - process lead support - leycroft - 2027": {
     "title": "Supply Chain Industrial Placement - Process Lead Support - Leycroft - 2027",
     "location": "Leicester",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Mechanical, Electrical",
     "kind": "placement",
-    "opens": "2027-07-01",
-    "deadline": "rolling",
+    "opens": null,
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/791/pepsico/work-placement-internship/88665/supply-chain-industrial-placement-process-lead-support-leycroft-2027",
     "company": "PepsiCo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "PepsiCo::supply chain industrial placement - process lead support - bursom - 2027": {
     "title": "Supply Chain Industrial Placement - Process Lead Support - Bursom - 2027",
     "location": "Leicester",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Process",
     "kind": "placement",
-    "opens": "2027-07-01",
-    "deadline": "rolling",
+    "opens": null,
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/791/pepsico/work-placement-internship/88663/supply-chain-industrial-placement-process-lead-support-bursom-2027",
     "company": "PepsiCo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "bp::summer internship - subsurface - petroleum & reservoir engineering (pere)": {
     "title": "Summer Internship - Subsurface - Petroleum & Reservoir Engineering (PERE)",
@@ -7310,14 +7310,14 @@
   "PepsiCo::engineering project management industrial placement 2027": {
     "title": "Engineering Project Management Industrial Placement 2027",
     "location": "Leicester",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Mechanical, Electrical",
     "kind": "placement",
-    "opens": "2027-07-01",
-    "deadline": "rolling",
+    "opens": null,
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/791/pepsico/work-placement-internship/88660/engineering-project-management-industrial-placement-2027",
     "company": "PepsiCo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Leonardo::summer placement materials engineer": {
     "title": "Summer Placement Materials Engineer",
@@ -7333,15 +7333,15 @@
   },
   "PepsiCo::supply chain industrial placement - enterprise asset management & inventory support - 2027": {
     "title": "Supply Chain Industrial Placement - Enterprise Asset Management & Inventory Support - 2027",
-    "location": "Leicester and Coventry",
-    "discipline": "Chemical",
+    "location": "Leicester, Coventry",
+    "discipline": "Chemical, Mechanical, Electrical",
     "kind": "placement",
-    "opens": "2027-07-01",
-    "deadline": "rolling",
+    "opens": null,
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/791/pepsico/work-placement-internship/88661/supply-chain-industrial-placement-enterprise-asset-management-and-inventory-support-2027",
     "company": "PepsiCo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "EDF::environmental safety industrial placement": {
     "title": "Environmental Safety Industrial Placement",
@@ -7454,14 +7454,14 @@
   "AtkinsRéalis::waste management industrial year placement": {
     "title": "Waste Management Industrial Year Placement",
     "location": "Birmingham, Bristol and Glasgow",
-    "discipline": "Environmental",
+    "discipline": "Nuclear, Environment, Energy",
     "kind": "placement",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/106/atkinsrealis/work-placement-internship/86608/waste-management-industrial-year-placement",
     "company": "AtkinsRéalis",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Quick Release (Automotive)::graduate consultant intake 2027": {
     "title": "Graduate Consultant Intake 2027",
@@ -7513,15 +7513,15 @@
   },
   "White & Case::middle east vacation scheme – spring 2027 (two weeks)": {
     "title": "Middle East Vacation Scheme – Spring 2027 (Two weeks)",
-    "location": "Abu Dhabi, Dubai and Riyadh",
+    "location": "Abu Dhabi, Dubai, Riyadh",
     "discipline": "Business",
-    "kind": "summer",
+    "kind": "internship",
     "opens": null,
     "deadline": "2027-01-08",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1399/white-and-case/graduate-job/84182/middle-east-vacation-scheme-spring-2027-two-weeks",
     "company": "White & Case",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Accenture::bristol software engineering graduate programme 2027 - 2028": {
     "title": "Bristol Software Engineering Graduate Programme 2027 - 2028",
@@ -7617,19 +7617,19 @@
     "stages": "",
     "link": "https://careers.atkinsrealis.com/en/jobs/waste-management-industrial-year-placement-pl-196",
     "company": "AtkinsRealis",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "AtkinsRealis::civil and structural engineering industrial year placement": {
     "title": "Civil and Structural Engineering Industrial Year Placement",
     "location": "Various locations",
-    "discipline": "Civil",
+    "discipline": "Civil, Structural",
     "kind": "placement",
     "opens": null,
     "deadline": null,
     "stages": "",
     "link": "https://careers.atkinsrealis.com/en/jobs/civil-and-structural-engineering-industrial-year-placement-pl-210",
     "company": "AtkinsRealis",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "AtkinsRealis::chemical and process engineering graduate programme": {
     "title": "Chemical and Process Engineering Graduate Programme",
@@ -7838,14 +7838,14 @@
   "Osborne Clarke::vacation scheme - summer 2027 - reading": {
     "title": "Vacation Scheme - Summer 2027 - Reading",
     "location": "Reading",
-    "discipline": "Chemical",
-    "kind": "internship",
+    "discipline": "Business",
+    "kind": "summer",
     "opens": "2027-06-01",
     "deadline": "2027-01-15",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1071/osborne-clarke/work-placement-internship/84734/vacation-scheme-summer-2027-reading",
     "company": "Osborne Clarke",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Osborne Clarke::vacation scheme - summer 2027 - bristol": {
     "title": "Vacation Scheme - Summer 2027 - Bristol",
@@ -7869,7 +7869,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1071/osborne-clarke/work-placement-internship/84732/vacation-scheme-summer-2027-london",
     "company": "Osborne Clarke",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Cummins::placement student - applied mechanics engineer": {
     "title": "Placement Student - Applied Mechanics Engineer",
@@ -8017,15 +8017,15 @@
   },
   "Engineering Power Solutions (EPS)::graduate electrical engineer": {
     "title": "Graduate Electrical Engineer",
-    "location": "Teesside and Glasgow",
+    "location": "Teesside, Glasgow",
     "discipline": "Electrical",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1490/engineering-power-solutions-eps/graduate-job/82548/graduate-electrical-engineer",
     "company": "Engineering Power Solutions (EPS)",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "EY::technology graduate programme (ey-parthenon) - september 2027 intake": {
     "title": "Technology Graduate Programme (EY-Parthenon) - September 2027 intake",
@@ -8065,7 +8065,7 @@
   },
   "La Fosse Academy::tech training academy": {
     "title": "Tech Training Academy",
-    "location": "London, Bury St Edmunds (Suffolk), Nottingham and York",
+    "location": "London, Bury St Edmunds, Nottingham, York",
     "discipline": "Software",
     "kind": "graduate",
     "opens": null,
@@ -8073,7 +8073,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1035/la-fosse-academy/graduate-job/82946/tech-training-academy",
     "company": "La Fosse Academy",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "EY::ey-parthenon graduate programmes - september 2027 intake": {
     "title": "EY-Parthenon Graduate Programmes - September 2027 intake",
@@ -8125,7 +8125,7 @@
   },
   "Capgemini Engineering::sap graduate technology consultant programme september 2027": {
     "title": "SAP Graduate Technology Consultant Programme September 2027",
-    "location": "Hove (Sussex) and Telford (Shropshire)",
+    "location": "Hove, Telford",
     "discipline": "Software",
     "kind": "graduate",
     "opens": "2027-09-01",
@@ -8133,7 +8133,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/368/capgemini-engineering/graduate-job/86849/sap-graduate-technology-consultant-programme-september-2027",
     "company": "Capgemini Engineering",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Digital Futures::junior fraud investigator": {
     "title": "Junior Fraud Investigator",
@@ -8229,7 +8229,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/86234/graduate-risk-and-controls-consulting-internal-audit-and-change",
     "company": "Deloitte",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Deloitte::graduate - technology strategy consulting - technology strategy & transformation": {
     "title": "Graduate - Technology Strategy Consulting - Technology Strategy & Transformation",
@@ -8589,7 +8589,7 @@
     "stages": "CV > Online Assessment > Video Interview > Assessment Centre",
     "link": "https://www.edfenergy.com/job/project-management-industrial-placement-in-bridgwater-jid-2345",
     "company": "EDF Energy",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "DTG::graduate digital consultant": {
     "title": "Graduate Digital Consultant",
@@ -8613,7 +8613,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/304/mtc/graduate-job/87964/graduate-research-engineer-component-manufacturing-technologies",
     "company": "MTC",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Arup::graduate water engineer/consultant": {
     "title": "Graduate Water Engineer/Consultant",
@@ -8673,19 +8673,19 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/759/cern/work-placement-internship/87644/short-term-internship-2027-chemical-materials-and-process-engineering",
     "company": "CERN",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Caterpillar::12 month industrial placement scheme - engineering": {
     "title": "12 Month Industrial Placement Scheme - Engineering",
     "location": "Peterborough",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Mechanical",
     "kind": "placement",
-    "opens": "2027-07-05",
+    "opens": null,
     "deadline": "2026-12-17",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/219/caterpillar-uk-ltd/work-placement-internship/84893/12-month-industrial-placement-scheme-engineering",
     "company": "Caterpillar",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "ASMPT::placement student, tooling": {
     "title": "Placement Student, Tooling",
@@ -8729,11 +8729,11 @@
     "discipline": "Software",
     "kind": "placement",
     "opens": "2027-06-01",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/679/leonardo/work-placement-internship/86666/industrial-placement-analytics-engineer",
     "company": "Leonardo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Sky::people internship - osterley": {
     "title": "People Internship - Osterley",
@@ -8893,15 +8893,15 @@
   },
   "PwC::graduate audit, accounting, tax and finance": {
     "title": "Graduate Audit, Accounting, Tax and Finance",
-    "location": "Aberdeen",
+    "location": "Aberdeen, Belfast",
     "discipline": "Business",
     "kind": "graduate",
     "opens": "2027-09-01",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/478/pwc/graduate-job/87407/graduate-audit-accounting-tax-and-finance",
     "company": "PwC",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "NatWest Group::graduate trainee - rbsi": {
     "title": "Graduate Trainee - RBSI",
@@ -8909,11 +8909,11 @@
     "discipline": "Business",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/233/natwest-group/graduate-job/84499/graduate-trainee-rbsi",
     "company": "NatWest Group",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "Thales::2027 bid & project management office graduate": {
     "title": "2027 Bid & Project Management Office Graduate",
@@ -8925,7 +8925,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/162/thales/graduate-job/85016/2027-bid-and-project-management-office-graduate",
     "company": "Thales",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Lift Schools::trainee physics teacher (initial teacher training) - tuition fee-paying route": {
     "title": "Trainee Physics Teacher (Initial Teacher Training) - Tuition Fee-paying route",
@@ -8953,15 +8953,15 @@
   },
   "Lloyds Banking Group::software engineer graduate scheme": {
     "title": "Software Engineer Graduate Scheme",
-    "location": "Edinburgh, Halifax, Bristol, Manchester",
+    "location": "Halifax, Leeds",
     "discipline": "Software",
     "kind": "graduate",
     "opens": null,
-    "deadline": "2026-11-29",
+    "deadline": "2027-01-10",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/275/lloyds-banking-group/graduate-job/82954/software-engineer-graduate-scheme",
+    "link": "https://www.gradcracker.com/hub/275/lloyds-banking-group/graduate-job/82955/software-engineer-graduate-scheme",
     "company": "Lloyds Banking Group",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "Accenture::glasgow software engineering graduate programme 2027 - 2028": {
     "title": "Glasgow Software Engineering Graduate Programme 2027 - 2028",
@@ -8979,13 +8979,13 @@
     "title": "Legal Vacation Scheme 2027 (Open to graduates)",
     "location": "London",
     "discipline": "Business",
-    "kind": "summer",
+    "kind": "internship",
     "opens": "2027-07-01",
     "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/478/pwc/graduate-job/84863/legal-vacation-scheme-2027-open-to-graduates",
     "company": "PwC",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Mishcon de Reya LLP::vacation scheme: spring 2027 (open to final year stem students)": {
     "title": "Vacation Scheme: Spring 2027 (Open to final year STEM students)",
@@ -9026,14 +9026,14 @@
   "Arup::graduate - vertical transportation engineer": {
     "title": "Graduate - Vertical Transportation Engineer",
     "location": "London",
-    "discipline": "Mechanical",
+    "discipline": "Software",
     "kind": "graduate",
     "opens": "2027-09-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/graduate-job/83590/graduate-vertical-transportation-engineer",
     "company": "Arup",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "Ark Teacher Training::ark teacher training programme (computing)": {
     "title": "Ark Teacher Training Programme (Computing)",
@@ -9099,17 +9099,17 @@
     "title": "Vacation Scheme: Summer 2027 (Open to final year STEM students)",
     "location": "London",
     "discipline": "Business",
-    "kind": "summer",
-    "opens": null,
+    "kind": "internship",
+    "opens": "2027-06-01",
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1406/mishcon-de-reya-llp/graduate-job/84545/vacation-scheme-summer-2027-open-to-final-year-stem-students",
     "company": "Mishcon de Reya LLP",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Network Rail::railway operations management graduate scheme": {
     "title": "Railway Operations Management Graduate Scheme",
-    "location": "Various locations",
+    "location": "Wigan, Chester",
     "discipline": "Business",
     "kind": "graduate",
     "opens": "2027-09-01",
@@ -9117,7 +9117,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/58/network-rail/graduate-job/85852/railway-operations-management-graduate-scheme",
     "company": "Network Rail",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Sigma Labs::graduate technology consultant programme (february 2027 start)": {
     "title": "Graduate Technology Consultant Programme (February 2027 start)",
@@ -9161,11 +9161,11 @@
     "discipline": "Software",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "2027-01-04",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/820/jane-street/graduate-job/82390/linux-engineer",
     "company": "Jane Street",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "Royal Navy::air engineer officer": {
     "title": "Air Engineer Officer",
@@ -9233,11 +9233,11 @@
     "discipline": "Business",
     "kind": "graduate",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/89/cgi/graduate-job/85933/business-graduate-project-delivery-2027",
     "company": "CGI",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "MathWorks::graduate - engineering development group": {
     "title": "Graduate - Engineering Development Group",
@@ -9304,12 +9304,12 @@
     "location": "Abu Dhabi, Dubai, Riyadh",
     "discipline": "Business",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2028-09-01",
     "deadline": "2027-01-08",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1399/white-and-case/graduate-job/84178/middle-east-training-contract",
     "company": "White & Case",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "White & Case::spring vacation scheme 2027 (open to final year stem students)": {
     "title": "Spring Vacation Scheme 2027 (Open to final year STEM students)",
@@ -9350,14 +9350,14 @@
   "MBDA::radio frequency systems engineer - summer placement 2027": {
     "title": "Radio Frequency Systems Engineer - Summer Placement 2027",
     "location": "Bristol",
-    "discipline": "Electrical",
+    "discipline": "Software",
     "kind": "summer",
     "opens": "2027-06-01",
     "deadline": "2027-01-04",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/115/mbda-uk/work-placement-internship/83933/radio-frequency-systems-engineer-summer-placement-2027",
     "company": "MBDA",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "BDO::2027 audit industrial placement programme": {
     "title": "2027 Audit Industrial Placement Programme",
@@ -9381,7 +9381,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/768/graham/work-placement-internship/86399/graham-academy-financial-placement-student",
     "company": "GRAHAM",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "EY::business consulting summer internship – northern ireland – june 2027 intake": {
     "title": "Business Consulting Summer Internship – Northern Ireland – June 2027 intake",
@@ -9400,12 +9400,12 @@
     "location": "Cambridge",
     "discipline": "Software",
     "kind": "summer",
-    "opens": "2027-06-01",
-    "deadline": null,
+    "opens": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/495/mathworks/work-placement-internship/83891/software-development-internship",
     "company": "MathWorks",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "ExxonMobil::placement - global trading - quantitative analyst - london 2027": {
     "title": "Placement - Global Trading - Quantitative Analyst - London 2027",
@@ -9448,12 +9448,12 @@
     "location": "Cambridge",
     "discipline": "Software",
     "kind": "summer",
-    "opens": "2027-06-01",
-    "deadline": null,
+    "opens": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/495/mathworks/work-placement-internship/85452/ux-design-internship-engineering-development-group",
     "company": "MathWorks",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Müller UK & Ireland Group::material controller intern": {
     "title": "Material Controller Intern",
@@ -9542,14 +9542,14 @@
   "Arup::summer internship - building services vertical transportation engineer": {
     "title": "Summer Internship - Building Services Vertical Transportation Engineer",
     "location": "London",
-    "discipline": "Mechanical",
+    "discipline": "Software",
     "kind": "summer",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2026-12-18",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/169/arup/work-placement-internship/85971/summer-internship-building-services-vertical-transportation-engineer",
     "company": "Arup",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "National Grid::accounting & finance industrial placement": {
     "title": "Accounting & Finance Industrial Placement",
@@ -9573,7 +9573,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/301/deloitte/work-placement-internship/86147/summer-vacation-scheme-tax-consulting",
     "company": "Deloitte",
-    "seen": "2026-11-16"
+    "seen": "2026-12-15"
   },
   "MBDA::product cyber security - undergraduate placement 2027": {
     "title": "Product Cyber Security - Undergraduate Placement 2027",
@@ -9649,15 +9649,15 @@
   },
   "Severn Trent::graduate treatment process engineer programme": {
     "title": "Graduate Treatment Process Engineer Programme",
-    "location": "Coventry, Derby, Shrewsbury (Shropshire)",
-    "discipline": "Process, Chemical",
+    "location": "Coventry, Shrewsbury (Shropshire), Derby",
+    "discipline": "Chemical, Process",
     "kind": "graduate",
     "opens": null,
     "deadline": "2027-01-03",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/graduate-job/88274/graduate-treatment-process-engineer-programme",
     "company": "Severn Trent",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Severn Trent::graduate engineering design - process": {
     "title": "Graduate Engineering Design - Process",
@@ -9669,7 +9669,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/graduate-job/88263/graduate-engineering-design-process",
     "company": "Severn Trent",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "GHD Engineering::graduate process engineer": {
     "title": "Graduate Process Engineer",
@@ -9681,7 +9681,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1168/ghd-engineering/graduate-job/88025/graduate-process-engineer",
     "company": "GHD Engineering",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Arla Foods::supply chain graduate programme 2027": {
     "title": "Supply Chain Graduate Programme 2027",
@@ -9693,7 +9693,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1413/arla-foods/graduate-job/87466/supply-chain-graduate-programme-2027",
     "company": "Arla Foods",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "CERN::junior materials engineer": {
     "title": "Junior Materials Engineer",
@@ -9705,7 +9705,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/759/cern/graduate-job/88099/junior-materials-engineer",
     "company": "CERN",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "AVEVA Solutions::software developer graduate": {
     "title": "Software Developer Graduate",
@@ -9781,15 +9781,15 @@
   },
   "Southern Water::graduate development programme – project management": {
     "title": "Graduate Development Programme – Project Management",
-    "location": "Falmer (East Sussex)",
-    "discipline": "Chemical",
+    "location": "Falmer",
+    "discipline": "Business",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-01",
     "deadline": "2027-01-11",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/520/southern-water/graduate-job/87896/graduate-development-programme-project-management",
     "company": "Southern Water",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Bird & Bird::summer vacation scheme 2027 (open to final year stem students)": {
     "title": "Summer Vacation Scheme 2027 (Open to final year STEM students)",
@@ -9809,59 +9809,59 @@
     "discipline": "Chemical, Process",
     "kind": "internship",
     "opens": null,
-    "deadline": "rolling",
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1168/ghd-engineering/work-placement-internship/88027/engineering-intern-process",
     "company": "GHD Engineering",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "PepsiCo::supply chain industrial placement - process lead support 2027": {
     "title": "Supply Chain Industrial Placement - Process Lead Support 2027",
     "location": "Coventry",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Mechanical, Electrical",
     "kind": "placement",
-    "opens": "2027-07-01",
-    "deadline": "rolling",
+    "opens": null,
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/791/pepsico/work-placement-internship/87981/supply-chain-industrial-placement-process-lead-support-2027",
     "company": "PepsiCo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "AVEVA Solutions::software developer intern": {
     "title": "Software Developer Intern",
     "location": "Cambridge (Hybrid)",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Software",
     "kind": "internship",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2026-12-31",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/202/aveva-solutions/work-placement-internship/88033/software-developer-intern",
+    "link": "https://www.gradcracker.com/hub/202/aveva-solutions/work-placement-internship/88032/software-developer-intern",
     "company": "AVEVA Solutions",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "PepsiCo::supply chain industrial placement – engineering & operations 2027": {
     "title": "Supply Chain Industrial Placement – Engineering & Operations 2027",
     "location": "Brigg (Lincolnshire)",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Mechanical, Electrical",
     "kind": "placement",
-    "opens": "2027-07-01",
-    "deadline": "rolling",
+    "opens": null,
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/791/pepsico/work-placement-internship/87985/supply-chain-industrial-placement-engineering-and-operations-2027",
     "company": "PepsiCo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Severn Trent::summer placement - environmental sampling & waste acceptance technician": {
     "title": "Summer Placement - Environmental Sampling & Waste Acceptance Technician",
     "location": "Sutton Coldfield (West Midlands)",
     "discipline": "Chemical",
     "kind": "summer",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2027-01-03",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/work-placement-internship/88296/summer-placement-environmental-sampling-and-waste-acceptance-technician",
     "company": "Severn Trent",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Amazon::operations engineer intern (field)": {
     "title": "Operations Engineer Intern (Field)",
@@ -9878,50 +9878,50 @@
   "PepsiCo::supply chain industrial placement – engineering, facilities & sustainability 2027": {
     "title": "Supply Chain Industrial Placement – Engineering, Facilities & Sustainability 2027",
     "location": "Lincoln",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Mechanical, Electrical",
     "kind": "placement",
-    "opens": "2027-07-01",
-    "deadline": "rolling",
+    "opens": null,
+    "deadline": null,
     "stages": "",
     "link": "https://www.gradcracker.com/hub/791/pepsico/work-placement-internship/87987/supply-chain-industrial-placement-engineering-facilities-and-sustainability-2027",
     "company": "PepsiCo",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Severn Trent::summer placement - design (waste treatment & bioresources)": {
     "title": "Summer Placement - Design (Waste Treatment & Bioresources)",
     "location": "Derby",
     "discipline": "Chemical, Process",
     "kind": "summer",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2027-01-03",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/work-placement-internship/88293/summer-placement-design-waste-treatment-and-bioresources",
     "company": "Severn Trent",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Severn Trent::summer placement - asset planning": {
     "title": "Summer Placement - Asset Planning",
     "location": "Coventry",
     "discipline": "Chemical, Process",
     "kind": "summer",
-    "opens": "2027-07-01",
+    "opens": null,
     "deadline": "2027-01-03",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/work-placement-internship/88287/summer-placement-asset-planning",
     "company": "Severn Trent",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Severn Trent::summer placement - strategic asset management": {
     "title": "Summer Placement - Strategic Asset Management",
     "location": "Coventry",
     "discipline": "Chemical, Process",
     "kind": "summer",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2027-01-03",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/work-placement-internship/88314/summer-placement-strategic-asset-management",
     "company": "Severn Trent",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "EDF::engineering and renewables industrial placement": {
     "title": "Engineering and Renewables Industrial Placement",
@@ -10101,7 +10101,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/923/keyence/work-placement-internship/88023/commercial-business-placement",
     "company": "KEYENCE",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Network Rail::project management year in industry": {
     "title": "Project Management Year In Industry",
@@ -10109,11 +10109,11 @@
     "discipline": "Business",
     "kind": "placement",
     "opens": "2027-09-01",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/58/network-rail/work-placement-internship/85850/project-management-year-in-industry",
     "company": "Network Rail",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "SLB::inventory coordinator intern (12 months)": {
     "title": "Inventory Coordinator Intern (12 months)",
@@ -10121,11 +10121,11 @@
     "discipline": "Business",
     "kind": "placement",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1/slb/work-placement-internship/88261/inventory-coordinator-intern-12-months",
     "company": "SLB",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Bird & Bird::summer vacation scheme 2027": {
     "title": "Summer Vacation Scheme 2027",
@@ -10193,11 +10193,11 @@
     "discipline": "Civil",
     "kind": "placement",
     "opens": "2027-06-21",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/528/mace-construct/work-placement-internship/88121/2027-construction-management-industrial-placement",
     "company": "Mace Construct",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "BAE Systems::summer intern systems engineer": {
     "title": "Summer Intern Systems Engineer",
@@ -10221,7 +10221,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/57/siemens/work-placement-internship/86304/hr-internship-12-months",
     "company": "Siemens",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Network Rail::(railway) operations management year in industry": {
     "title": "(Railway) Operations Management Year In Industry",
@@ -10276,12 +10276,12 @@
     "location": "Coventry",
     "discipline": "Business",
     "kind": "summer",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2027-01-03",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/work-placement-internship/88291/summer-placement-data-analyst",
     "company": "Severn Trent",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "London Stock Exchange Group::product & market planning graduate programme (risk intelligence)": {
     "title": "Product & Market Planning Graduate Programme (Risk Intelligence)",
@@ -10317,7 +10317,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/graduate-job/88315/graduate-finance-programme",
     "company": "Severn Trent",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "LSR Partners::trainee tax associate": {
     "title": "Trainee Tax Associate",
@@ -10489,7 +10489,7 @@
   },
   "Severn Trent::graduate construction & engineering project manager": {
     "title": "Graduate Construction & Engineering Project Manager",
-    "location": "Shrewsbury (Shropshire)",
+    "location": "Shrewsbury",
     "discipline": "Business",
     "kind": "graduate",
     "opens": "2027-09-01",
@@ -10497,7 +10497,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/414/severn-trent/graduate-job/88306/graduate-construction-and-engineering-project-manager",
     "company": "Severn Trent",
-    "seen": "2026-11-23"
+    "seen": "2026-12-15"
   },
   "Cambridge Consultants::technology scholarship scheme (2027 start)": {
     "title": "Technology Scholarship Scheme (2027 start)",
@@ -10593,19 +10593,19 @@
     "stages": "",
     "link": "https://careers.atkinsrealis.com/en/jobs/chemical-and-process-engineering-summer-placement-pl-176",
     "company": "AtkinsRealis",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Gexcon::graduate process safety consultant": {
     "title": "Graduate Process Safety Consultant",
     "location": "Warrington",
-    "discipline": "Chemical, Process",
+    "discipline": "Chemical",
     "kind": "graduate",
-    "opens": null,
+    "opens": "2027-09-06",
     "deadline": "2027-01-29",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1142/gexcon/graduate-job/88485/graduate-process-safety-consultant",
     "company": "Gexcon",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Roxel::safety, health and environmental graduate": {
     "title": "Safety, Health and Environmental Graduate",
@@ -10617,7 +10617,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1419/roxel/graduate-job/88418/safety-health-and-environmental-graduate",
     "company": "Roxel",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "CERN::mechanical engineer for vacuum": {
     "title": "Mechanical Engineer for Vacuum",
@@ -10641,7 +10641,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/99/defence-equipment-and-support/graduate-job/88429/digital-leadership-graduate-scheme-cyber-risk-management",
     "company": "Defence Equipment & Support",
-    "seen": "2026-11-30"
+    "seen": "2026-12-15"
   },
   "Veolia UK::transfer station operative": {
     "title": "Transfer Station Operative",
@@ -10665,7 +10665,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/96/kbr/work-placement-internship/88424/intern-ppp",
     "company": "KBR",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Phillips 66::laboratory technician industrial placement": {
     "title": "Laboratory Technician Industrial Placement",
@@ -10732,12 +10732,12 @@
     "location": "Bicester (Oxfordshire), Eynsham (West Oxfordshire) and Oxford",
     "discipline": "Business",
     "kind": "placement",
-    "opens": "2027-06-01",
-    "deadline": null,
+    "opens": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1018/siemens-healthineers/work-placement-internship/87564/health-and-safety-intern",
     "company": "Siemens Healthineers",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "BAE Systems::undergraduate electrical power engineer": {
     "title": "Undergraduate Electrical Power Engineer",
@@ -10804,12 +10804,12 @@
     "location": "London (Hybrid)",
     "discipline": "Business",
     "kind": "summer",
-    "opens": "2027-06-01",
+    "opens": null,
     "deadline": "2027-01-15",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1115/oliver-wyman/work-placement-internship/82579/summer-internship-2027",
     "company": "Oliver Wyman",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Herbert Smith Freehills Kramer::2027 london - summer vacation scheme": {
     "title": "2027 London - Summer Vacation Scheme",
@@ -10829,11 +10829,11 @@
     "discipline": "Business",
     "kind": "summer",
     "opens": "2027-07-01",
-    "deadline": "2026-12-04",
+    "deadline": "2027-01-08",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/392/sky/work-placement-internship/87775/people-internship-livingston",
     "company": "Sky",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Barclays::2027 human resources industrial placement programme": {
     "title": "2027 Human Resources Industrial Placement Programme",
@@ -10864,12 +10864,12 @@
     "location": "Edinburgh",
     "discipline": "Software",
     "kind": "summer",
-    "opens": "2027-06-01",
-    "deadline": null,
+    "opens": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/233/natwest-group/work-placement-internship/88187/engineering-internship",
     "company": "NatWest Group",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Deloitte::summer vacation scheme - indirect tax consulting": {
     "title": "Summer Vacation Scheme - Indirect Tax Consulting",
@@ -10989,7 +10989,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1147/uk-atomic-energy-authority/work-placement-internship/88711/year-in-industry-process-engineering",
     "company": "UK Atomic Energy Authority",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "UK Atomic Energy Authority::year in industry - process engineer": {
     "title": "Year in Industry - Process Engineer",
@@ -11001,19 +11001,19 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1147/uk-atomic-energy-authority/work-placement-internship/88716/year-in-industry-process-engineer",
     "company": "UK Atomic Energy Authority",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Johnson Matthey::industrial placement student": {
     "title": "Industrial Placement Student",
     "location": "Sonning (Reading)",
-    "discipline": "Chemical",
+    "discipline": "Chemical, Chemistry",
     "kind": "placement",
-    "opens": "2027-07-01",
+    "opens": null,
     "deadline": "2027-01-08",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/147/johnson-matthey/work-placement-internship/88760/industrial-placement-student",
     "company": "Johnson Matthey",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "UK Atomic Energy Authority::year in industry - r&d engineer": {
     "title": "Year in Industry - R&D Engineer",
@@ -11025,7 +11025,7 @@
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1147/uk-atomic-energy-authority/work-placement-internship/88718/year-in-industry-r-and-d-engineer",
     "company": "UK Atomic Energy Authority",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "National Grid::procurement industrial internship": {
     "title": "Procurement Industrial Internship",
@@ -11053,15 +11053,15 @@
   },
   "Deloitte::summer vacation scheme - it audit": {
     "title": "Summer Vacation Scheme - IT Audit",
-    "location": "Glasgow (Hybrid), Birmingham (Hybrid)",
+    "location": "Manchester (Hybrid)",
     "discipline": "Software",
     "kind": "summer",
     "opens": "2027-06-01",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/301/deloitte/work-placement-internship/88467/summer-vacation-scheme-it-audit",
+    "link": "https://www.gradcracker.com/hub/301/deloitte/work-placement-internship/88471/summer-vacation-scheme-it-audit",
     "company": "Deloitte",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Osborne Clarke::vacation scheme/training contract - summer 2027 - bristol": {
     "title": "Vacation Scheme/Training Contract - Summer 2027 - Bristol",
@@ -11090,14 +11090,14 @@
   "CERN::radiological characterisation physicist": {
     "title": "Radiological Characterisation Physicist",
     "location": "Meyrin (Geneva, Switzerland)",
-    "discipline": "Physics",
+    "discipline": "Physics, Nuclear",
     "kind": "graduate",
-    "opens": "2027-04-01",
+    "opens": null,
     "deadline": "2027-01-13",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/759/cern/graduate-job/88328/radiological-characterisation-physicist",
     "company": "CERN",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Amentum::graduate mechanical engineer": {
     "title": "Graduate Mechanical Engineer",
@@ -11113,15 +11113,15 @@
   },
   "Amentum::graduate safety case engineer": {
     "title": "Graduate Safety Case Engineer",
-    "location": "Glasgow, Risley (Warrington), Knutsford (Cheshire), Gloucester",
-    "discipline": "Nuclear",
+    "location": "Glasgow, Knutsford (Cheshire), Gloucester",
+    "discipline": "Nuclear, Chemical, Mechanical, Electrical, Software",
     "kind": "graduate",
-    "opens": "2027-09-01",
-    "deadline": "2026-12-15",
+    "opens": null,
+    "deadline": "2026-12-24",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1306/amentum/graduate-job/88544/graduate-safety-case-engineer",
     "company": "Amentum",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Amentum::graduate materials scientist": {
     "title": "Graduate Materials Scientist",
@@ -11138,50 +11138,50 @@
   "Amentum::graduate asset management engineer": {
     "title": "Graduate Asset Management Engineer",
     "location": "Bristol",
-    "discipline": "Business",
+    "discipline": "Business, Data, Analytics, Nuclear, Environmental",
     "kind": "graduate",
-    "opens": "2027-09-01",
-    "deadline": "2026-12-15",
+    "opens": null,
+    "deadline": "2026-12-24",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1306/amentum/graduate-job/88516/graduate-asset-management-engineer",
     "company": "Amentum",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Amentum::graduate physicist": {
     "title": "Graduate Physicist",
-    "location": "Knutsford (Cheshire), Risley (Warrington)",
-    "discipline": "Physics",
+    "location": "Risley (Warrington), Knutsford (Cheshire)",
+    "discipline": "Physics, Nuclear, Maths, Software",
     "kind": "graduate",
-    "opens": "2027-09-01",
-    "deadline": "2026-12-15",
+    "opens": null,
+    "deadline": "2026-12-24",
     "stages": "",
-    "link": "https://www.gradcracker.com/hub/1306/amentum/graduate-job/88519/graduate-physicist",
+    "link": "https://www.gradcracker.com/hub/1306/amentum/graduate-job/88540/graduate-physicist",
     "company": "Amentum",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Amentum::graduate commissioning engineer": {
     "title": "Graduate Commissioning Engineer",
     "location": "Sellafield",
-    "discipline": "Mechanical",
+    "discipline": "Mechanical, Electrical, Chemical, Nuclear",
     "kind": "graduate",
-    "opens": "2027-09-01",
-    "deadline": "2026-12-15",
+    "opens": null,
+    "deadline": "2026-12-24",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1306/amentum/graduate-job/88538/graduate-commissioning-engineer",
     "company": "Amentum",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Vorteq Sports::r&d internship": {
     "title": "R&D Internship",
     "location": "Silverstone (Northamptonshire)",
-    "discipline": "Mechanical",
+    "discipline": "Software",
     "kind": "placement",
     "opens": null,
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/1239/vorteq-sports/work-placement-internship/88763/r-and-d-internship",
     "company": "Vorteq Sports",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Barclays::2027 retail, business and customer banking summer internship programme": {
     "title": "2027 Retail, Business and Customer Banking Summer Internship Programme",
@@ -11189,11 +11189,11 @@
     "discipline": "Business",
     "kind": "summer",
     "opens": "2027-06-01",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/180/barclays/work-placement-internship/88565/2027-retail-business-and-customer-banking-summer-internship-programme",
     "company": "Barclays",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "BAE Systems::undergraduate systems engineer": {
     "title": "Undergraduate Systems Engineer",
@@ -11213,11 +11213,11 @@
     "discipline": "Business",
     "kind": "summer",
     "opens": "2027-06-01",
-    "deadline": null,
+    "deadline": "rolling",
     "stages": "",
     "link": "https://www.gradcracker.com/hub/58/network-rail/work-placement-internship/88677/project-management-summer-placement",
     "company": "Network Rail",
-    "seen": "2026-12-07"
+    "seen": "2026-12-15"
   },
   "Lloyds Banking Group::wealth and insurance industrial placement": {
     "title": "Wealth and Insurance Industrial Placement",
@@ -11266,5 +11266,461 @@
     "link": "https://www.gradcracker.com/hub/33/cummins/work-placement-internship/85730/placement-student-health-safety-and-environment",
     "company": "Cummins",
     "seen": "2026-12-07"
+  },
+  "MWH Treatment::graduate process engineer (central)": {
+    "title": "Graduate Process Engineer (Central)",
+    "location": "Hattersley (Greater Manchester)",
+    "discipline": "Chemical, Process",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/803/mwh-treatment/graduate-job/88790/graduate-process-engineer-central",
+    "company": "MWH Treatment",
+    "seen": "2026-12-15"
+  },
+  "Thames Water::chemical engineering graduate": {
+    "title": "Chemical Engineering Graduate",
+    "location": "Reading (Hybrid)",
+    "discipline": "Chemical",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-01-04",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/877/thames-water/graduate-job/88768/chemical-engineering-graduate",
+    "company": "Thames Water",
+    "seen": "2026-12-15"
+  },
+  "Thames Water::waste management graduate": {
+    "title": "Waste Management Graduate",
+    "location": "Deephams, Hogsmill, Mogden, Reading",
+    "discipline": "Environmental",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "2027-01-04",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/877/thames-water/graduate-job/88774/waste-management-graduate",
+    "company": "Thames Water",
+    "seen": "2026-12-15"
+  },
+  "CERN::co2 cooling engineer for cms": {
+    "title": "CO2 Cooling Engineer for CMS",
+    "location": "Geneva (Switzerland)",
+    "discipline": "Chemical",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2026-12-20",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/759/cern/graduate-job/88597/co2-cooling-engineer-for-cms",
+    "company": "CERN",
+    "seen": "2026-12-15"
+  },
+  "Phillips 66::process controls engineer placement": {
+    "title": "Process Controls Engineer Placement",
+    "location": "South Killingholme (North Lincolnshire)",
+    "discipline": "Chemical, Electrical",
+    "kind": "placement",
+    "opens": null,
+    "deadline": "2026-12-16",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/337/phillips-66/work-placement-internship/88856/process-controls-engineer-placement",
+    "company": "Phillips 66",
+    "seen": "2026-12-15"
+  },
+  "Edwards::science & engineering innovation year in industry 2027/28 - chemistry/chemical engineering": {
+    "title": "Science & Engineering Innovation Year in Industry 2027/28 - Chemistry/Chemical Engineering",
+    "location": "Clevedon (North Somerset)",
+    "discipline": "Chemical, Chemistry",
+    "kind": "placement",
+    "opens": null,
+    "deadline": "2027-01-24",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/238/edwards/work-placement-internship/88810/science-and-engineering-innovation-year-in-industry-2027-28-chemistry-chemical-engineering",
+    "company": "Edwards",
+    "seen": "2026-12-15"
+  },
+  "Morgan Sindall Infrastructure::graduate mechanical engineer - nuclear": {
+    "title": "Graduate Mechanical Engineer - Nuclear",
+    "location": "Preston and Cumbria",
+    "discipline": "Mechanical, Nuclear",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-01-24",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/1030/morgan-sindall-infrastructure/graduate-job/88806/graduate-mechanical-engineer-nuclear",
+    "company": "Morgan Sindall Infrastructure",
+    "seen": "2026-12-15"
+  },
+  "SSE::transmission operational safety graduate": {
+    "title": "Transmission Operational Safety Graduate",
+    "location": "Perth",
+    "discipline": "Electrical",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "2026-12-20",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/420/sse/graduate-job/88910/transmission-operational-safety-graduate",
+    "company": "SSE",
+    "seen": "2026-12-15"
+  },
+  "Osborne Clarke::vacation scheme/training contract - summer 2027 - london": {
+    "title": "Vacation Scheme/Training Contract - Summer 2027 - London",
+    "location": "London",
+    "discipline": "Business",
+    "kind": "internship",
+    "opens": "2027-06-01",
+    "deadline": "2027-01-15",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/1071/osborne-clarke/graduate-job/84733/vacation-scheme-training-contract-summer-2027-london",
+    "company": "Osborne Clarke",
+    "seen": "2026-12-15"
+  },
+  "Severn Trent::graduate operational and environmental leadership programme": {
+    "title": "Graduate Operational and Environmental Leadership Programme",
+    "location": "Warwickshire",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "2027-01-03",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/414/severn-trent/graduate-job/88278/graduate-operational-and-environmental-leadership-programme",
+    "company": "Severn Trent",
+    "seen": "2026-12-15"
+  },
+  "WTW::2027 employee experience consulting graduate programme": {
+    "title": "2027 Employee Experience Consulting Graduate Programme",
+    "location": "London",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-02-01",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/294/wtw/graduate-job/88873/2027-employee-experience-consulting-graduate-programme",
+    "company": "WTW",
+    "seen": "2026-12-15"
+  },
+  "Heidelberg Materials::graduate area general manager - aar": {
+    "title": "Graduate Area General Manager - AAR",
+    "location": "Dagenham, Chelmsford",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "2026-12-21",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/752/heidelberg-materials/graduate-job/87615/graduate-area-general-manager-aar",
+    "company": "Heidelberg Materials",
+    "seen": "2026-12-15"
+  },
+  "Raytheon::graduate project manager - enterprise performance group (gdp - september 2027 start)": {
+    "title": "Graduate Project Manager - Enterprise Performance Group (GDP - September 2027 Start)",
+    "location": "Harlow",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/173/raytheon-systems-limited/graduate-job/88937/graduate-project-manager-enterprise-performance-group-gdp-september-2027-start",
+    "company": "Raytheon",
+    "seen": "2026-12-15"
+  },
+  "Royal Navy::marine engineer officer": {
+    "title": "Marine Engineer Officer",
+    "location": "Dartmouth, UK, International",
+    "discipline": "Mechanical",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/138/royal-navy/graduate-job/6630/marine-engineer-officer",
+    "company": "Royal Navy",
+    "seen": "2026-12-15"
+  },
+  "Womble Bond Dickinson::training contract 2029 - london": {
+    "title": "Training Contract 2029 - London",
+    "location": "London",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-01-25",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/1396/womble-bond-dickinson/graduate-job/82849/training-contract-2029-london",
+    "company": "Womble Bond Dickinson",
+    "seen": "2026-12-15"
+  },
+  "MathWorks::software engineer in test - engineering development group": {
+    "title": "Software Engineer in Test - Engineering Development Group",
+    "location": "Cambridge",
+    "discipline": "Software",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/495/mathworks/graduate-job/87637/software-engineer-in-test-engineering-development-group",
+    "company": "MathWorks",
+    "seen": "2026-12-15"
+  },
+  "Osborne Clarke::vacation scheme/training contract - summer 2027 - reading": {
+    "title": "Vacation Scheme/Training Contract - Summer 2027 - Reading",
+    "location": "Reading",
+    "discipline": "Business",
+    "kind": "internship",
+    "opens": "2027-06-01",
+    "deadline": "2027-01-15",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/1071/osborne-clarke/graduate-job/84735/vacation-scheme-training-contract-summer-2027-reading",
+    "company": "Osborne Clarke",
+    "seen": "2026-12-15"
+  },
+  "Lloyds Banking Group::corporate banking graduate role - crown dependencies": {
+    "title": "Corporate Banking Graduate Role - Crown Dependencies",
+    "location": "Jersey, Guernsey, Isle of Man",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-01-28",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/275/lloyds-banking-group/graduate-job/88652/corporate-banking-graduate-role-crown-dependencies",
+    "company": "Lloyds Banking Group",
+    "seen": "2026-12-15"
+  },
+  "Jane Street::software engineer": {
+    "title": "Software Engineer",
+    "location": "London",
+    "discipline": "Software",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-01-04",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/820/jane-street/graduate-job/82389/software-engineer",
+    "company": "Jane Street",
+    "seen": "2026-12-15"
+  },
+  "Persimmon Homes::graduate management trainee": {
+    "title": "Graduate Management Trainee",
+    "location": "Cornwall, Plymouth",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "2027-01-25",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/1430/persimmon-homes/graduate-job/88383/graduate-management-trainee",
+    "company": "Persimmon Homes",
+    "seen": "2026-12-15"
+  },
+  "Barclays::quantitative analytics associate graduate programme 2027": {
+    "title": "Quantitative Analytics Associate Graduate Programme 2027",
+    "location": "London",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-02-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/180/barclays/graduate-job/83374/quantitative-analytics-associate-graduate-programme-2027",
+    "company": "Barclays",
+    "seen": "2026-12-15"
+  },
+  "Deloitte::graduate - security cleared government & public sector (gps) - operations, industry & domain solutions": {
+    "title": "Graduate - Security Cleared Government & Public Sector (GPS) - Operations, Industry & Domain Solutions",
+    "location": "Manchester",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/88448/graduate-security-cleared-government-and-public-sector-gps-operations-industry-and-domain-solutions",
+    "company": "Deloitte",
+    "seen": "2026-12-15"
+  },
+  "Bloomberg::2027 bloomberg customer support - japanese & mandarin speakers - february or july start": {
+    "title": "2027 Bloomberg Customer Support - Japanese & Mandarin Speakers - February or July start",
+    "location": "London",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-02-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/200/bloomberg-l-p/graduate-job/86900/2027-bloomberg-customer-support-japanese-and-mandarin-speakers-february-or-july-start",
+    "company": "Bloomberg",
+    "seen": "2026-12-15"
+  },
+  "Womble Bond Dickinson::training contract 2029 - plymouth": {
+    "title": "Training Contract 2029 - Plymouth",
+    "location": "Plymouth",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-01-25",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/1396/womble-bond-dickinson/graduate-job/88496/training-contract-2029-plymouth",
+    "company": "Womble Bond Dickinson",
+    "seen": "2026-12-15"
+  },
+  "Mace Construct::2027 construction management graduate": {
+    "title": "2027 Construction Management Graduate",
+    "location": "London",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-09-13",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/528/mace-construct/graduate-job/88119/2027-construction-management-graduate",
+    "company": "Mace Construct",
+    "seen": "2026-12-15"
+  },
+  "Womble Bond Dickinson::training contract 2029 - newcastle": {
+    "title": "Training Contract 2029 - Newcastle",
+    "location": "Newcastle",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": null,
+    "deadline": "2027-01-25",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/1396/womble-bond-dickinson/graduate-job/82763/training-contract-2029-newcastle",
+    "company": "Womble Bond Dickinson",
+    "seen": "2026-12-15"
+  },
+  "CGI::business graduate - project manager - january 2027": {
+    "title": "Business Graduate - Project Manager - January 2027",
+    "location": "Bristol, London, Leatherhead",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-01-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/89/cgi/graduate-job/85927/business-graduate-project-manager-january-2027",
+    "company": "CGI",
+    "seen": "2026-12-15"
+  },
+  "Deloitte::graduate - tax consulting": {
+    "title": "Graduate - Tax Consulting",
+    "location": "Reading",
+    "discipline": "Business",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/301/deloitte/graduate-job/85260/graduate-tax-consulting",
+    "company": "Deloitte",
+    "seen": "2026-12-15"
+  },
+  "Arup::graduate audiovisual & theatre design": {
+    "title": "Graduate Audiovisual & Theatre Design",
+    "location": "London, Southampton",
+    "discipline": "Software",
+    "kind": "graduate",
+    "opens": "2027-09-01",
+    "deadline": "2026-12-18",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/169/arup/graduate-job/83630/graduate-audiovisual-and-theatre-design",
+    "company": "Arup",
+    "seen": "2026-12-15"
+  },
+  "Visa::finance intern": {
+    "title": "Finance Intern",
+    "location": "London (Hybrid)",
+    "discipline": "Business",
+    "kind": "internship",
+    "opens": "2027-06-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/909/visa/work-placement-internship/88900/finance-intern",
+    "company": "Visa",
+    "seen": "2026-12-15"
+  },
+  "EY::audit summer internship – northern ireland – june 2027 intake": {
+    "title": "Audit Summer Internship – Northern Ireland – June 2027 intake",
+    "location": "Belfast",
+    "discipline": "Business",
+    "kind": "summer",
+    "opens": "2027-06-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/615/ey/work-placement-internship/86969/audit-summer-internship-northern-ireland-june-2027-intake",
+    "company": "EY",
+    "seen": "2026-12-15"
+  },
+  "BAE Systems::undergraduate electrical engineer": {
+    "title": "Undergraduate Electrical Engineer",
+    "location": "Portsmouth Naval Base, Barrow-in-Furness (Cumbria) and Broad Oak (Cumbria)",
+    "discipline": "Electrical",
+    "kind": "placement",
+    "opens": "2027-06-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/141/bae-systems/work-placement-internship/85414/undergraduate-electrical-engineer",
+    "company": "BAE Systems",
+    "seen": "2026-12-15"
+  },
+  "Bosch::undergraduate placement year 2027 – product reliability intern": {
+    "title": "Undergraduate Placement Year 2027 – Product Reliability Intern",
+    "location": "Worcester",
+    "discipline": "Mechanical",
+    "kind": "placement",
+    "opens": "2027-07-01",
+    "deadline": "2027-01-10",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/400/bosch/work-placement-internship/88653/undergraduate-placement-year-2027-product-reliability-intern",
+    "company": "Bosch",
+    "seen": "2026-12-15"
+  },
+  "EY::tax summer internship – northern ireland – june 2027 intake": {
+    "title": "Tax Summer Internship – Northern Ireland – June 2027 intake",
+    "location": "Belfast",
+    "discipline": "Business",
+    "kind": "summer",
+    "opens": "2027-06-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/615/ey/work-placement-internship/86970/tax-summer-internship-northern-ireland-june-2027-intake",
+    "company": "EY",
+    "seen": "2026-12-15"
+  },
+  "PA Consulting Group::2027 industrial placement - consulting (people & change)": {
+    "title": "2027 Industrial Placement - Consulting (People & Change)",
+    "location": "Belfast",
+    "discipline": "Business",
+    "kind": "placement",
+    "opens": "2027-07-01",
+    "deadline": "rolling",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/401/pa-consulting-group/work-placement-internship/86841/2027-industrial-placement-consulting-people-and-change",
+    "company": "PA Consulting Group",
+    "seen": "2026-12-15"
+  },
+  "Lloyds Banking Group::brands, marketing and experience internship scheme": {
+    "title": "Brands, Marketing and Experience Internship Scheme",
+    "location": "Bristol (Hybrid)",
+    "discipline": "Business",
+    "kind": "summer",
+    "opens": null,
+    "deadline": "2026-12-20",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/275/lloyds-banking-group/work-placement-internship/87273/brands-marketing-and-experience-internship-scheme",
+    "company": "Lloyds Banking Group",
+    "seen": "2026-12-15"
+  },
+  "Jane Street::windows engineer internship (june - september)": {
+    "title": "Windows Engineer Internship (June - September)",
+    "location": "London",
+    "discipline": "Software",
+    "kind": "summer",
+    "opens": "2027-06-01",
+    "deadline": "2027-01-04",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/820/jane-street/work-placement-internship/82845/windows-engineer-internship-june-september",
+    "company": "Jane Street",
+    "seen": "2026-12-15"
+  },
+  "Network Rail::business ethics year in industry": {
+    "title": "Business Ethics Year in Industry",
+    "location": "Milton Keynes",
+    "discipline": "Business",
+    "kind": "placement",
+    "opens": "2027-09-01",
+    "deadline": "2027-01-08",
+    "stages": "",
+    "link": "https://www.gradcracker.com/hub/58/network-rail/work-placement-internship/88824/business-ethics-year-in-industry",
+    "company": "Network Rail",
+    "seen": "2026-12-15"
   }
 }
